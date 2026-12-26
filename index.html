@@ -80,7 +80,7 @@ figcaption{padding-top:14px}
 <footer class="wrap">Decor Shoppers</footer>
 <script>
 // Add the real business details here
-const SHOP = { whatsapp: "+91098104 87200", address: "A-462,Pocket B, Prahlad Garhi Village, Vasundhra, Ghaziabaad, uttar Pradesh 201012", time: "Friday, 9:30 AM–9:30 PM", mapLink: "https://maps.app.goo.gl/BbZLdYBaeoPeoo4r5" };
+const SHOP = { whatsapp: "+91098104 87200", address: "A-462,Pocket B, Prahlad Garhi Village, Vasundhra, Ghaziabaad, uttar Pradesh 201012", time: "Monday, 9:30 AM–9:30 PM ", mapLink: "https://maps.app.goo.gl/BbZLdYBaeoPeoo4r5" };
 const rect=(c,x,y,w,h,r=0)=>`<rect class="${c}" x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}"/>`;
 const line=d=>`<path class="l" d="${d}"/>`;
 // name, text, photo file (optional), drawing
@@ -106,6 +106,7 @@ SPACES.forEach(([t,d,photo,art])=>{
 });
 $("space").add(new Option("Living room"),0); $("space").selectedIndex=0;
 $("addr").textContent=SHOP.address; $("A-462,Pocket B, Prahlad Garhi Village, Vasundhra, Ghaziabaad, uttar Pradesh 201012").textContent=SHOP.time;
+  $("time").textContent = SHOP.time;
 $("map").href=SHOP.mapLink||"https://maps.app.goo.gl/BbZLdYBaeoPeoo4r5";
 $("form").onsubmit=e=>{
   e.preventDefault();
