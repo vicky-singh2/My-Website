@@ -106,7 +106,7 @@ SPACES.forEach(([t,d,photo,art])=>{
 });
 $("space").add(new Option("Living room"),0); $("space").selectedIndex=0;
 $("addr").textContent=SHOP.address; $("A-462,Pocket B, Prahlad Garhi Village, Vasundhra, Ghaziabaad, uttar Pradesh 201012").textContent=SHOP.time;
-$("time").textContent = "Monday - Sunday,9:30 AM - 7:30 PM";
+document.getElementById("time").textContent = "monday - sunday,9:30 AM - 7:30 PM";
 $("map").href=SHOP.mapLink||"https://maps.app.goo.gl/BbZLdYBaeoPeoo4r5";
 $("form").onsubmit=e=>{
   e.preventDefault();
